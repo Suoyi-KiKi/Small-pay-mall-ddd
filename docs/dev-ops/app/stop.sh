@@ -1,0 +1,1 @@
+docker stop Small-pay-mall-ddd

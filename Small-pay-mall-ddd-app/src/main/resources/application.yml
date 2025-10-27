@@ -1,0 +1,5 @@
+spring:
+  config:
+    name: Small-pay-mall-ddd-app
+  profiles:
+    active: dev
